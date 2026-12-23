@@ -307,8 +307,12 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.
   .sticky-wa { background-color: var(--forest); }
 }
 @media (max-width: 480px) {
-  .brand-logo-photo { width: 42px; height: 42px; flex-basis: 42px; }
-  .brand-name { font-size: 0.98rem; }
+  .brand-logo-photo { width: 40px; height: 40px; flex-basis: 40px; }
+  .brand-lockup { gap: 8px; }
+  .brand-name { font-size: 0.9rem; }
+  .header-actions { gap: 6px; }
+  .lang-btn { min-height: 38px; padding: 0 9px; font-size: 0.8rem; }
+  .menu-toggle { width: 38px; height: 38px; }
   .hero-cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .hero-cta-row .btn { padding: 10px 8px; font-size: 0.9rem; width: 100%; }
   .hero-cta-row .btn-wa-full { grid-column: 1 / -1; }
